@@ -7,5 +7,5 @@
       - Comment
     - CommentForm
   - SearchBar
-  - AppFooter
+  - Footer
 ```
