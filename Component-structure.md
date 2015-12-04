@@ -2,9 +2,9 @@
 - App
   - Header
   - CommentBox
-    - CommentStatistics
     - CommentList
       - Comment
+    - CommentStatistics
     - CommentForm
   - SearchBar
   - Footer
