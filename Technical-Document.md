@@ -32,3 +32,4 @@ The state on the index page:
   * `commentsTotalNumber`
   * `currentPage`
   * `commentsDataType`:  1: Default list. 2: Search Result list
+  * `comments`
