@@ -1,12 +1,15 @@
 * App
   * Header
-    * LoginButton
-    * LoginModal
-    * LogoutButton
-    * RegisterButton
-    * RegisterModal
-    * UserUpdateButton
-    * UserUpdateModal
+    * SignIn
+      * LoginButton
+      * LoginModal
+    * SignUp
+      * RegisterButton
+      * RegisterModal
+    * UpdateUser
+      * UserUpdateButton
+      * UserUpdateModal
+    * SignOutButton
   * CommentBox
     * CommentList
       * Comment
