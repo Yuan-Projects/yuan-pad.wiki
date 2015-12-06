@@ -1,3 +1,5 @@
+## Component structure
+
 * App
   * Header
     * SignIn
