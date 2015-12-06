@@ -24,12 +24,13 @@ The component hierarchy on the index page:
 
 The state on the index page:
 
-  * `searchText`: The search text the user has entered
-  * `currentUser`: The user identity 
-  * `commentsData`: All the comments to be displayed, and statistics information.
   * `appConfig`
-  * `translations`
+  * `comments`
+  * `commentListType`
   * `commentsTotalNumber`
   * `currentPage`
-  * `commentsDataType`:  1: Default list. 2: Search Result list
-  * `comments`
+  * `currentUser`: The user identity 
+  * `searchText`: The search text the user has entered
+  * `translations`
+
+
