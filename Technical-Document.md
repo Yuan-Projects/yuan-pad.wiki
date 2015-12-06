@@ -1,5 +1,7 @@
 ## Component structure
 
+The component hierarchy on the index page: 
+
 * App
   * Header
     * SignIn
