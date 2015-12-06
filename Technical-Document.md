@@ -27,3 +27,8 @@ The state on the index page:
   * `searchText`: The search text the user has entered
   * `currentUser`: The user identity 
   * `commentsData`: All the comments to be displayed, and statistics information.
+  * `appConfig`
+  * `translations`
+  * `commentsTotalNumber`
+  * `currentPage`
+  * `commentsDataType`:  1: Default list. 2: Search Result list
