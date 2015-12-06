@@ -24,6 +24,6 @@ The component hierarchy on the index page:
 
 The state on the index page:
 
-  * searchText: The search text the user has entered
-  * currentUser: The user identity 
-  * commentsData: All the comments to be displayed, and statistics information.
+  * `searchText`: The search text the user has entered
+  * `currentUser`: The user identity 
+  * `commentsData`: All the comments to be displayed, and statistics information.
