@@ -47,3 +47,11 @@ The state on the index page:
     * ACPIpConfig
     * ACPUsers
   * ACPFooter
+
+State on the administration control panel:
+
+* `appConfig`
+* `acpData`
+* `activeTab`
+* `currentUser`
+* `translations`
