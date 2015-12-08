@@ -50,8 +50,8 @@ The state on the index page:
 
 State on the administration control panel:
 
-* `appConfig`
 * `acpData`
 * `activeTab`
+* `appConfig`
 * `currentUser`
 * `translations`
