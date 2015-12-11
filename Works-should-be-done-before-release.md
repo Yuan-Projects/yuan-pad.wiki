@@ -1,0 +1,1 @@
+1. `DEBUG_MODE` should be set to `false`.
