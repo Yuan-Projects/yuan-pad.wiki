@@ -1,5 +1,5 @@
 ## Comments 
-* Get comments by page id.
+* **Get comments by page id.**
 
     This API returns all comments if the pagination is turned off, the page number specified in the GET parameter will be ignored.
 
@@ -36,7 +36,7 @@ or
 }
     ```
 
-* Create a comment.
+* **Create a comment.**
 
     URL: `index.php?controller=post&action=create`
 
@@ -56,7 +56,7 @@ or
 }
     ```
 
-* Update a comment.
+* **Update a comment.**
 
     Update a comment, the root user only.
 
@@ -64,7 +64,7 @@ or
 
     Parameters: mid, update_content
 
-* Show detailed information of a comment.
+* **Show detailed information of a comment.**
 
     URL: `index.php?controller=post&acton=show`
     
@@ -72,7 +72,7 @@ or
 
     Parameters: mid
 
-* Delete a comment. Root user only.
+* **Delete a comment. Root user only.**
 
     URL: `index.php?controller=post&action=delete`
 
@@ -80,7 +80,7 @@ or
 
     Parameters: mid
 
-* Delete multiple comments. Root user only.
+* **Delete multiple comments. Root user only.**
 
     URL: `index.php?controller=post&action=delete_multi_messages`
 
@@ -88,7 +88,7 @@ or
 
     Parameters: select_mid
 
-* Delete all comments. Root user only.
+* **Delete all comments. Root user only.**
 
     URL: `index.php?controller=post&action=deleteAll`
  
