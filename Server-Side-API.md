@@ -282,6 +282,12 @@ or
   ```
 * **User Update**
 
+    URL: `index.php?controller=user&action=update`
+
+    Method: POST
+
+    Parameters: mid, user, pwd, email
+
   ```
   {
     "status": "OK"
