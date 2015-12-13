@@ -295,6 +295,13 @@ or
   ``` 
 * **Sign In**
   
+
+    URL: `index.php?controller=user&action=login`
+
+    Method: POST
+
+    Params: user, password
+
     URL: 
 
   ```
