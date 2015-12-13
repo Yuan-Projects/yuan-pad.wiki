@@ -56,6 +56,46 @@ or
 }
     ```
 
+* Update a comment.
+
+    Update a comment, the root user only.
+
+    URL: `index.php?controller=post&action=update`
+
+    Parameters: mid, update_content
+
+* Show detailed information of a comment.
+
+    URL: `index.php?controller=post&acton=show`
+    
+    Method: GET
+
+    Parameters: mid
+
+* Delete a comment. Root user only.
+
+    URL: `index.php?controller=post&action=delete`
+
+    Method: POST
+
+    Parameters: mid
+
+* Delete multiple comments. Root user only.
+
+    URL: `index.php?controller=post&action=delete_multi_messages`
+
+    Method: POST
+
+    Parameters: select_mid
+
+* Delete all comments. Root user only.
+
+    URL: `index.php?controller=post&action=deleteAll`
+ 
+    Method: POST
+
+    Parameters: N/A
+
 ## IP Filter
 
 * Add an IP to the black list. Note only the root user is allowed to call this API.
