@@ -314,13 +314,23 @@ or
   }
   ```
 
-* **Delete a user**
+* **Delete a user** Root User Only.
 
     URL: `index.php?controller=user&action=delete`
 
     Method: POST
 
     Parameters: uid
+
+
+
+* **Remove all users** Root User Only.
+
+    URL: `index.php?controller=user&action=deleteAll`
+
+    Method: POST
+
+    Parameters: N/A
 
 
 ## Search
