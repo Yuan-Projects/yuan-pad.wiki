@@ -209,8 +209,30 @@ or
     Parameters: N/A
 
 
-## User Modal
-* Sign Up
+## Users
+
+* **Get all users.** Root User Only.
+
+    URL: `index.php?controller=user&action=list`
+
+    Method: GET
+ 
+    Parameters: N/A
+
+    ```
+{
+    "statusCode": 200,
+    "statusText": "OK",
+    "response": [{
+        "uid": "52",
+        "username": "test",
+        "password": "test",
+        "email": "test@ss.com",
+        "reg_time": "4444"
+    }]
+}
+    ```
+* **Sign Up**
 
   ```
   {
@@ -218,14 +240,14 @@ or
     "uid": 18
   }
   ```
-* User Update
+* **User Update**
 
   ```
   {
     "status": "OK"
   }
   ``` 
-* Sign In
+* **Sign In**
   
   ```
   {
