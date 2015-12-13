@@ -314,6 +314,14 @@ or
   }
   ```
 
+* **Delete a user***
+
+    URL: `index.php?controller=user&action=delete`
+
+    Method: POST
+
+    Parameters: uid
+
 
 ## Search
 
