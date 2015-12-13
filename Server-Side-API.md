@@ -232,6 +232,40 @@ or
     }]
 }
     ```
+
+* **Get a specified user information by uid**
+
+    URL: `index.php?controller=user&action=show`
+
+    Method: GET
+
+    Parameters: uid
+
+
+    ```
+{
+    "statusCode": 200,
+    "statusText": "OK",
+    "response": {
+        "uid": "52",
+        "username": "test",
+        "password": "test",
+        "email": "test@ss.com",
+        "reg_time": "4444"
+    }
+}
+    ```
+
+or 
+
+    ```
+{
+    "statusCode": 404,
+    "statusText": "Not Found",
+    "response": "\u7528\u6237\u4e0d\u5b58\u5728."
+}
+    ```
+
 * **Sign Up**
 
     URL: `index.php?controller=user&action=create`
