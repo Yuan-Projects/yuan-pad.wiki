@@ -38,15 +38,15 @@ or
 
 * Create a comment.
 
-URL: `index.php?controller=post&action=create`
+    URL: `index.php?controller=post&action=create`
 
-Method: POST
+    Method: POST
 
-Parameters: user, content
+    Parameters: user, content
 
-Response:
+    Response:
 
-```
+    ```
 {
     "statusCode": 200,
     "statusText": "OK",
@@ -54,7 +54,7 @@ Response:
         "insert_id": 5
     }
 }
-```
+    ```
 
 ## IP Filter
 
