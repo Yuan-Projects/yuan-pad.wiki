@@ -1,2 +1,0 @@
-* [Comments](#comments)
-* IP Filter
