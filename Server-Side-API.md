@@ -200,6 +200,14 @@ or
 
     Parameters: N/A
 
+* **Returns translations according to the site language set.**
+
+    URL: `index.php?controller=config&action=getTranslations`
+
+    Method: GET
+
+    Parameters: N/A
+
 
 ## User Modal
 * Sign Up
