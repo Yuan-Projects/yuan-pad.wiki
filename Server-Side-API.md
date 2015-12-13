@@ -255,3 +255,11 @@ or
     "response": []
 }
 ```
+
+## RSS output
+
+URL: `index.php?action=rss`
+
+Method: GET
+
+Parameters: N/A
