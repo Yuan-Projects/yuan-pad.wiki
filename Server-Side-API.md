@@ -36,6 +36,25 @@ or
 }
     ```
 
+## IP Filter
+
+* Add an IP to the black list. Note only the root user is allowed to call this API.
+
+  URL: index.php?controller=badip&action=create
+
+  Method: POST
+
+  Parameter: ip 
+
+
+  ```
+{
+    "statusCode": 200,
+    "statusText": "OK",
+    "response": []
+}
+  ```
+
 ## User Modal
 * Sign Up
 
