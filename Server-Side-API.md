@@ -44,7 +44,24 @@ or
 
   Method: POST
 
-  Parameter: ip 
+  Parameter: ip Required.
+
+
+  ```
+{
+    "statusCode": 200,
+    "statusText": "OK",
+    "response": []
+}
+  ```
+
+* Remove one or more IP from the black list. Note only the root user is allowed to call this API.
+
+  URL: index.php?controller=badip&action=update
+
+  Method: POST
+
+  Parameter: select_ip Required.
 
 
   ```
