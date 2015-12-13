@@ -96,6 +96,40 @@ or
 
     Parameters: N/A
 
+## Replies
+
+* **Create a reply.** Root User Only
+    URL: `index.php?controller=reply&action=create`
+
+    Method: POST
+
+    Parameters: mid, content
+
+* **Show the detailed information of a reply** Root user only.
+   
+    URL: `index.php?controller=reply&action=show`
+
+    Method: GET
+
+    Parameters: mid
+
+* **Delete a reply** Root user only.
+
+    URL: `index.php?controller=reply&action=delete`
+
+    Method: POST
+
+    Parameter: mid
+
+* **Delete all replies** Root user only.
+  
+    URL: `index.php?controller=reply&action=deleteAll`
+
+    Method: POST
+
+    Parameters: N/A
+
+
 ## IP Filter
 
 * Add an IP to the black list. Note only the root user is allowed to call this API.
