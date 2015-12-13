@@ -124,6 +124,43 @@ or
   }
   ```
 
+
+## Search
+
+URL: `index.php?controller=search`
+
+Method: POST or GET
+
+Parameter: s 
+
+```
+{
+    "statusCode": 200,
+    "statusText": "OK",
+    "response": [{
+        "id": "54",
+        "ip": "127.0.0.1",
+        "uid": null,
+        "uname": "anonymous",
+        "post_content": "hhhhhhhh",
+        "time": "566666",
+        "reply_content": null,
+        "reply_time": null,
+        "b_username": null
+    }]
+}
+```
+
+or 
+
+```
+{
+    "statusCode": 404,
+    "statusText": "Not Found",
+    "response": []
+}
+```
+
 ## Administration Control Panel
 
 * ACP Data
