@@ -72,6 +72,23 @@ or
 }
   ```
 
+## Site Configurations
+* Update Site Configurations. Note only the root user is allowed to call this API.
+  
+  URL: `index.php?controller=config&action=update`
+
+  Method: `POST`
+
+  Parameters: board_name, site_close, close_reason, admin_email, copyright_info, filter_words, valid_code_open, page_on, num_perpage, theme, timezone, lang, password, filter_type, allowed_tags
+
+  ```
+{
+    "statusCode": 200,
+    "statusText": "OK",
+    "response": []
+}
+  ```
+
 ## User Modal
 * Sign Up
 
