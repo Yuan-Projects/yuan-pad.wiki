@@ -184,6 +184,23 @@ or
 }
   ```
 
+* **Returns all site configuration except admin password and filter words.**
+
+    URL: `index.php?controller=config&action=show`
+
+    Method: GET
+
+    Parameters: N/A
+
+* **Returns all site configuration except admin password.**
+
+    URL: `index.php?controller=config&action=showAll`
+
+    Method: GET
+
+    Parameters: N/A
+
+
 ## User Modal
 * Sign Up
 
