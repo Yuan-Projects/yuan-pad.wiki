@@ -1,6 +1,8 @@
 ## Comments 
 * Get comments by page id.
 
+This API returns all comments if the pagination is turned off, the page number specified in the GET parameter will be ignored.
+
     URL: index.php?controller=post&action=list
 
     Method: GET
