@@ -3,7 +3,7 @@
 
     This API returns all comments if the pagination is turned off, the page number specified in the GET parameter will be ignored.
 
-    URL: index.php?controller=post&action=list
+    URL: `index.php?controller=post&action=list`
 
     Method: GET
 
@@ -35,6 +35,26 @@ or
     "response": []
 }
     ```
+
+* Create a comment.
+
+URL: `index.php?controller=post&action=create`
+
+Method: POST
+
+Parameters: user, content
+
+Response:
+
+```
+{
+    "statusCode": 200,
+    "statusText": "OK",
+    "response": {
+        "insert_id": 5
+    }
+}
+```
 
 ## IP Filter
 
