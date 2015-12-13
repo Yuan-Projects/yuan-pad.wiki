@@ -234,6 +234,12 @@ or
     ```
 * **Sign Up**
 
+    URL: `index.php?controller=user&action=create`
+
+    Method: POST
+
+    Parameters: user, pwd, email
+
   ```
   {
     "user": "myusername",
@@ -249,6 +255,8 @@ or
   ``` 
 * **Sign In**
   
+    URL: 
+
   ```
   {
     "admin": "adminusername",
