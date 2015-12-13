@@ -356,6 +356,13 @@ or
 
     Parameters: N/A
 
+* **Get current user identity**
+
+    URL: `index.php?controller=user&action=getUserInfo`   
+
+    Method: GET
+
+    Parameters: N/A
 
 ## Search
 
