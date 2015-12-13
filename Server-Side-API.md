@@ -1,3 +1,12 @@
+## Comments 
+* Get comments by page id.
+
+    URL: index.php?controller=post&action=list
+
+    Method: GET
+
+    Params: page 
+
 ## User Modal
 * Sign Up
 
