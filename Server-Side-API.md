@@ -288,3 +288,13 @@ URL: `index.php?action=rss`
 Method: GET
 
 Parameters: N/A
+
+## MISC 
+
+* Show the CAPTCHA image.
+
+URL: `index.php?action=captcha`
+
+Method: GET
+
+Parameters: N/A
