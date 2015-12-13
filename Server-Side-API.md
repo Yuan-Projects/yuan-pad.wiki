@@ -5,7 +5,33 @@
 
     Method: GET
 
-    Params: page 
+    Params: page Number Optional
+
+    ```
+{
+    "statusCode": 200,
+    "statusText": "OK",
+    "response": [{
+        "id": "53",
+        "ip": "127.0.0.1",
+        "uid": null,
+        "uname": "anonymous",
+        "post_content": "test",
+        "time": null,
+        "reply_content": null,
+        "reply_time": null,
+        "b_username": null
+    }]
+}
+    ```
+or
+    ```
+{
+    "statusCode": 404,
+    "statusText": "Not Found",
+    "response": []
+}
+    ```
 
 ## User Modal
 * Sign Up
