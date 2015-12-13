@@ -314,7 +314,7 @@ or
   }
   ```
 
-* **Delete a user***
+* **Delete a user**
 
     URL: `index.php?controller=user&action=delete`
 
