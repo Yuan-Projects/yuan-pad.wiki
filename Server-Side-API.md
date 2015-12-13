@@ -348,6 +348,14 @@ or
 
     Parameters: select_uid
 
+* **Sign Out**
+
+    URL: `index.php?controller=user&action=logout`   
+
+    Method: POST
+
+    Parameters: N/A
+
 
 ## Search
 
