@@ -293,8 +293,8 @@ Parameters: N/A
 
 * Show the CAPTCHA image.
 
-URL: `index.php?action=captcha`
+    URL: `index.php?action=captcha`
 
-Method: GET
+    Method: GET
 
-Parameters: N/A
+    Parameters: N/A
