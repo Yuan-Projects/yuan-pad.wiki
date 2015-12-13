@@ -333,6 +333,15 @@ or
     Parameters: N/A
 
 
+* **Remove multiple users** Root User Only.
+
+    URL: `index.php?controller=user&action=delete_multi`
+
+    Method: POST
+
+    Parameters: select_uid
+
+
 ## Search
 
 URL: `index.php?controller=search`
