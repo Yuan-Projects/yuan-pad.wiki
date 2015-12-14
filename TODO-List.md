@@ -2,3 +2,4 @@
 2. Implements the queryWithLimit() function in Ysqlite.php
 3. HTTP Only cookie.
 4. Password encryption.
+5. Maintenance Mode 
