@@ -3,3 +3,4 @@
 3. HTTP Only cookie.
 4. Password encryption.
 5. Maintenance Mode 
+6. CAPTCHA
