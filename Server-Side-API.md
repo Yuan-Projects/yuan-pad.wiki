@@ -11,28 +11,34 @@
 
     ```
 {
-    "statusCode": 200,
-    "statusText": "OK",
-    "response": [{
-        "id": "53",
-        "ip": "127.0.0.1",
-        "uid": null,
-        "uname": "anonymous",
-        "post_content": "test",
-        "time": null,
-        "reply_content": null,
-        "reply_time": null,
-        "b_username": null
-    }]
+  "statusCode": 200,
+  "statusText": "OK",
+  "response": {
+    "comments": [{
+      "id": "54",
+      "ip": "127.0.0.1",
+      "uid": null,
+      "uname": "anonymous",
+      "post_content": "hhhhhhhh",
+      "time": "566666",
+      "reply_content": null,
+      "reply_time": null,
+      "b_username": null
+    }],
+    "total": 1
+  }
 }
     ```
 or
 
     ```
 {
-    "statusCode": 404,
-    "statusText": "Not Found",
-    "response": []
+  "statusCode": 404,
+  "statusText": "Not Found",
+  "response": {
+    "comments": [],
+    "total": 0
+  }
 }
     ```
 
