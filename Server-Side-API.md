@@ -112,7 +112,7 @@ or
 
 ## Replies
 
-* **Create a reply.** Root User Only
+* **Create or update a reply.** Root User Only
 
     URL: `index.php?controller=reply&action=create`
 
