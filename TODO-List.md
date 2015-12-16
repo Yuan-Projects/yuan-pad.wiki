@@ -1,2 +1,1 @@
 1. Implements the queryWithLimit() function in Ymssql.php
-2. Implements the queryWithLimit() function in Ysqlite.php
