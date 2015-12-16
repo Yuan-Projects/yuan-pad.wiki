@@ -416,9 +416,9 @@ Parameters: N/A
 
 ## Administration Control Panel
 
-* **Site Overview Information** Root user only.
+* **Site System Information** Root user only.
 
-    URL: `index.php?controller=site&action=getOverviewInfo`
+    URL: `index.php?controller=site&action=getSystemInformation`
 
     Method: GET
 
