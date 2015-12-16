@@ -1,4 +1,12 @@
 ## Comments 
+* **Get all comments from server** Root user only.
+
+    URL: `index.php?controller=post&action=all`
+
+    Method: POST
+
+    Parameters: N/A
+
 * **Get comments by page id.**
 
     This API returns all comments if the pagination is turned off, the page number specified in the GET parameter will be ignored.
