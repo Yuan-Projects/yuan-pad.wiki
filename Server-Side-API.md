@@ -414,6 +414,32 @@ Method: GET
 
 Parameters: N/A
 
+## Administration Control Panel
+
+* **Site Overview Information** Root user only.
+
+    URL: `index.php?controller=site&action=getOverviewInfo`
+
+    Method: GET
+
+    Parameters: N/A
+
+    ```
+{
+  "statusCode": 200,
+  "statusText": "OK",
+  "response": {
+    "commentsTotal": 1,
+    "repliesTotal": 0,
+    "appVersion": "1.2",
+    "phpVersion": "5.5.15",
+    "gdVersion": "2.0.35",
+    "registerGlobals": "Off",
+    "magicQuotesGPC": "Off",
+    "zipSupport": "On"
+  }
+}
+    ```
 ## MISC 
 
 * Show the CAPTCHA image.
