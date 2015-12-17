@@ -147,6 +147,24 @@ or
 
 ## IP Filter
 
+* **Get the black list** Root user only.
+
+    URL: `index.php?controller=badip&action=list`
+
+    Method: GET
+
+    Parameters: N/A
+
+    ```
+{
+  "statusCode": 200,
+  "statusText": "OK",
+  "response": [{
+    "ip": "192.168.1.25"
+  }]
+}
+    ```
+
 * Add an IP to the black list. Note only the root user is allowed to call this API.
 
   URL: index.php?controller=badip&action=create
