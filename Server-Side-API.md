@@ -318,7 +318,7 @@ or
 
     Method: POST
 
-    Parameters: mid, user, pwd, email
+    Parameters: mid, user, pwd(optional), email
 
   ```
   {
