@@ -45,15 +45,17 @@ The API lets you do the following with the User resource.
 ## User Properties
 <table>
 <thead>
-  <tr><th>Property</th><th>Description</th></tr>
+  <tr><th>Property</th><th>Type</th><th>Description</th></tr>
 </thead>
 <tbody>
   <tr>
     <td>uid</td>
+    <td>integer</td>
     <td><p><code>{ "uid": 5 }</code></p><p>The account id</p></td>
   </tr>
   <tr>
     <td>user_type</td>
+    <td>string</td>
     <td>
 <p><code>{ "user_type": "regular"}</code></p>
 <p>The type of the account is:  </p>
@@ -65,10 +67,14 @@ The API lets you do the following with the User resource.
 </td>
   </tr>
   <tr>
-    <td>username</td><td><p><code>{ "username": "rainyjune" }</code></p><p>The user name of this account</p></td>
+    <td>username</td>
+    <td>string</td>
+<td><p><code>{ "username": "rainyjune" }</code></p><p>The user name of this account</p></td>
   </tr>
   <tr>
-    <td>email</td><td><p><code>{ "email": "email@example.com" }</code></p><p>Email address associated with this account</p></td>
+    <td>email</td>
+    <td>string</td>
+<td><p><code>{ "email": "email@example.com" }</code></p><p>Email address associated with this account</p></td>
   </tr>
 </tbody>
 </table>
@@ -147,7 +153,7 @@ The API lets you do the following with the User resource.
         "statusCode": 200,
         "statusText": "OK",
         "response": {
-            "uid": "11",
+            "uid": 11,
             "username": "jobs",
             "email": "jobs@example.com"
         }
