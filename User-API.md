@@ -310,3 +310,13 @@ The API lets you do the following with the User resource.
         }
     }
     ```
+
+    Response 3 (A user signed in failed):
+
+    ```
+    {
+        "statusCode": 404,
+        "statusText": "Not Found",
+        "response": "Invalid username or password!"
+    }
+    ```
