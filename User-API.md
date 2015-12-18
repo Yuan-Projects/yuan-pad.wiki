@@ -439,3 +439,13 @@ The API lets you do the following with the User resource.
         "response": []
     }
     ```
+
+* GET `index.php?controller=user&action=getUserInfo`
+
+    Get current user's identity.
+
+    Response:
+
+    ```
+
+    ```
