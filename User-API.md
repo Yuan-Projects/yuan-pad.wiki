@@ -311,7 +311,7 @@ The API lets you do the following with the User resource.
     }
     ```
 
-    Response 3 (A user signed in failed):
+    Response 3 (A user signed in failed): (a 404 or 401 error will be returned)
 
     ```
     {
