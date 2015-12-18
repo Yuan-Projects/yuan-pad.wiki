@@ -159,3 +159,40 @@ The API lets you do the following with the User resource.
         }
     }
     ```
+
+* POST `index.php?controller=user&action=create`
+
+    Create a new user.
+
+    Request:
+
+    <table>
+    <thead>
+    <tr>
+      <th>Query String Parameter</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>user</td>
+      <td>string</td>
+      <td>The user name</td>
+    </tr>
+    <tr>
+      <td>pwd</td>
+      <td>string</td>
+      <td>The user password</td>
+    </tr>
+    <tr>
+      <td>email</td>
+      <td>string</td>
+      <td>Email address associated with this account</td>
+    </tr>
+    </tbody>
+    </table>
+
+    Response:
+
+    ```
+
+    ```
