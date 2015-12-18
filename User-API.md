@@ -256,3 +256,57 @@ The API lets you do the following with the User resource.
         }
     }
     ```
+
+* POST `index.php?controller=user&action=login`
+
+    Login a user.
+
+    <table>
+    <thead>
+    <tr>
+      <th>Query String Parameter</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>user</td>
+      <td>string</td>
+      <td>The user name</td>
+    </tr>
+    <tr>
+      <td>password</td>
+      <td>string</td>
+      <td>The account password</td>
+    </tr>
+    </tbody>
+    </table>
+
+    Response 1 (A regular user signed in successfully):
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": {
+            "uid": "14",
+            "user_type": "regular",
+            "username": "newuser",
+            "email": "newaddress@example.com"
+        }
+    }
+    ```
+
+    Response 2 (The root user signed in sucessfully):
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": {
+            "uid": -1,
+            "user_type": "admin",
+            "username": "root",
+            "email": "rainyjune@live.cn"
+        }
+    }
+    ```
