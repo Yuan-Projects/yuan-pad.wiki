@@ -1,4 +1,4 @@
 API List
 * Comment
 * Reply
-* [User](../User-API)
+* [User](User-API)
