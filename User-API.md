@@ -50,17 +50,25 @@ The API lets you do the following with the User resource.
 <tbody>
   <tr>
     <td>uid</td>
-    <td>The account id</td>
+    <td><p><code>{ "uid": 5 }</code></p><p>The account id</p></td>
   </tr>
   <tr>
     <td>user_type</td>
-    <td>The type of the account is:  
+    <td>
+<p><code>{ "user_type": "regular"}</code></p>
+<p>The type of the account is:  </p>
 <ul>
 <li>admin - The root user.
 <li>regular - A regular account.
 <li>guest - An anonymous account.
 </ul>
 </td>
+  </tr>
+  <tr>
+    <td>user</td><td>The user name of this account</td>
+  </tr>
+  <tr>
+    <td>email</td><td>Email address associated with this account</td>
   </tr>
 </tbody>
 </table>
