@@ -65,10 +65,10 @@ The API lets you do the following with the User resource.
 </td>
   </tr>
   <tr>
-    <td>user</td><td>The user name of this account</td>
+    <td>user</td><td><p><code>{ "user": "rainyjune" }</code></p><p>The user name of this account</p></td>
   </tr>
   <tr>
-    <td>email</td><td>Email address associated with this account</td>
+    <td>email</td><td><p><code>{ "email": "email@example.com" }</code></p><p>Email address associated with this account</p></td>
   </tr>
 </tbody>
 </table>
