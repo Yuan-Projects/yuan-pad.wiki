@@ -42,4 +42,21 @@ The API lets you do the following with the User resource.
 
     Get current user's identity.
 
-## 
+## User Properties
+<table>
+<thead>
+  <tr><th>Property</th><th>Description</th></tr>
+</thead>
+<tbody>
+  <tr>
+    <td>user_type</td>
+    <td>The type of the account is:  
+<ul>
+<li>admin - The root user.
+<li>regular - A regular account.
+<li>guest - An anonymous account.
+</ul>
+</td>
+  </tr>
+</tbody>
+</table>
