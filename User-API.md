@@ -365,3 +365,18 @@ The API lets you do the following with the User resource.
         }]
     }
     ```
+
+* POST `index.php?controller=user&action=deleteAll`
+
+    Remove all users permanently.(Root user only)
+
+
+    Response: 
+  
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": []
+    }
+    ```
