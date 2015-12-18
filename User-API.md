@@ -444,8 +444,33 @@ The API lets you do the following with the User resource.
 
     Get current user's identity.
 
-    Response:
+    Response 1: (The root user)
 
     ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": {
+            "uid": -1,
+            "user_type": "admin",
+            "username": "root",
+            "email": "rainyjune@live.cn"
+        }
+    }
+    ```
 
+
+    Response 2: (a regular user)
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": {
+            "uid": "15",
+            "user_type": "regular",
+            "username": "user1",
+            "email": "user1@example.com"
+        }
+    }
     ```
