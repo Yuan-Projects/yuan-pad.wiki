@@ -79,6 +79,22 @@ The API lets you do the following with the User resource.
 
     Get all users. (Root user only).
 
+    Request:
+
+    <table>
+    <thead>
+    <tr>
+      <th>Request Header</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>RequestVerificationToken</td>
+      <td>Required. </td>
+    </tr>
+    </tbody>
+    </table>
+
     Response:
 
     ```
