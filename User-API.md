@@ -51,7 +51,7 @@ The API lets you do the following with the User resource.
   <tr>
     <td>uid</td>
     <td>integer</td>
-    <td><p><code>{ "uid": 5 }</code></p><p>The account id</p></td>
+    <td><p><code>{ "uid": 5 }</code></p><p>The account id, note that the root user and anonymous users have the value of <code>-1</code>.</p></td>
   </tr>
   <tr>
     <td>user_type</td>
