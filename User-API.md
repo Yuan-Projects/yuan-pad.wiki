@@ -320,3 +320,48 @@ The API lets you do the following with the User resource.
         "response": "Invalid username or password!"
     }
     ```
+
+* POST `index.php?controller=user&action=delete`
+
+    Remove a user permanently, and then receive a list of all users. (Root user only)
+
+
+    <table>
+    <thead>
+    <tr>
+      <th>Query String Parameter</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>uid</td>
+      <td>integer</td>
+      <td>The account id</td>
+    </tr>
+    </tbody>
+    </table>
+
+    Response:
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": [{
+            "uid": 13,
+            "username": "jerry",
+            "email": "jerry@example.com",
+            "user_type": "regular"
+        }, {
+            "uid": 11,
+            "username": "jobs",
+            "email": "jobs@example.com",
+            "user_type": "regular"
+        }, {
+            "uid": 10,
+            "username": "steve",
+            "email": "steve@example.com",
+            "user_type": "regular"
+        }]
+    }
+    ```
