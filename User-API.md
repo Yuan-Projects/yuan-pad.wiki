@@ -130,12 +130,13 @@ The API lets you do the following with the User resource.
     <table>
     <thead>
     <tr>
-      <th>Query String Parameter</th><th>Description</th>
+      <th>Query String Parameter</th><th>Type</th><th>Description</th>
     </tr>
     </thead>
     <tbody>
     <tr>
       <td>uid</td>
+      <td>integer</td>
       <td>Required. <p>Request without this parameter will get an error something likes:</p> <p><code>{"statusCode":400,"statusText":"Bad Request","response":[]}</code><p>
 <p>If you are an anonymous user and visit this API:</p>
 <p><code>{"statusCode":401,"statusText":"Not Authorized","response":"Login required"}</code></p> 
@@ -194,5 +195,14 @@ The API lets you do the following with the User resource.
     Response:
 
     ```
-
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": {
+            "uid": 14,
+            "username": "newuser",
+            "email": "testuser@example.com",
+            "user_type": "regular"
+        }
+    }
     ```
