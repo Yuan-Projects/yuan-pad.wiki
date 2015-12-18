@@ -427,3 +427,15 @@ The API lets you do the following with the User resource.
         }]
     }
     ```
+
+* POST `index.php?controller=user&action=logout`
+
+    Logout a user.
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": []
+    }
+    ```
