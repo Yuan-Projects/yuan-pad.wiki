@@ -380,3 +380,7 @@ The API lets you do the following with the User resource.
         "response": []
     }
     ```
+
+* POST `index.php?controller=user&action=delete_multi`
+
+    Remove multiple users permanently.
