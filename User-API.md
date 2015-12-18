@@ -402,3 +402,28 @@ The API lets you do the following with the User resource.
     </tr>
     </tbody>
     </table>
+
+    Response: 
+  
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": [{
+            "uid": 18,
+            "username": "user4",
+            "email": "user4@example.com",
+            "user_type": "regular"
+        }, {
+            "uid": 17,
+            "username": "user3",
+            "email": "user3@example.com",
+            "user_type": "regular"
+        }, {
+            "uid": 15,
+            "username": "user1",
+            "email": "user1@example.com",
+            "user_type": "regular"
+        }]
+    }
+    ```
