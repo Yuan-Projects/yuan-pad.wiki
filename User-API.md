@@ -325,6 +325,7 @@ The API lets you do the following with the User resource.
 
     Remove a user permanently, and then receive a list of all users. (Root user only)
 
+    Request:
 
     <table>
     <thead>
@@ -383,4 +384,21 @@ The API lets you do the following with the User resource.
 
 * POST `index.php?controller=user&action=delete_multi`
 
-    Remove multiple users permanently.
+    Remove multiple users permanently. (Root user only)
+
+    Request:
+
+    <table>
+    <thead>
+    <tr>
+      <th>Query String Parameter</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>select_uid</td>
+      <td>array</td>
+      <td>The account ids will be deleted from database.</td>
+    </tr>
+    </tbody>
+    </table>
