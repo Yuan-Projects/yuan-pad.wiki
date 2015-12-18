@@ -474,3 +474,18 @@ The API lets you do the following with the User resource.
         }
     }
     ```
+
+    Response 3: (an anonymous user)
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": {
+            "uid": -1,
+            "user_type": "guest",
+            "username": "",
+            "email": ""
+        }
+    }
+    ```
