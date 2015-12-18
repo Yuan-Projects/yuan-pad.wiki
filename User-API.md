@@ -206,3 +206,53 @@ The API lets you do the following with the User resource.
         }
     }
     ```
+
+* POST `index.php?controller=user&action=update`
+
+    Update a user. (A specific user is only allowed to update by himself or the root user)
+
+    Request:
+
+    <table>
+    <thead>
+    <tr>
+      <th>Query String Parameter</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>uid</td>
+      <td>integer</td>
+      <td>The account id</td>
+    </tr>
+    <tr>
+      <td>user</td>
+      <td>string</td>
+      <td>The user name</td>
+    </tr>
+    <tr>
+      <td>pwd</td>
+      <td>string</td>
+      <td>Optional. <p>The user password</p><p>Please leave it empty if you don't want to change the password.</p></td>
+    </tr>
+    <tr>
+      <td>email</td>
+      <td>string</td>
+      <td>Email address associated with this account</td>
+    </tr>
+    </tbody>
+    </table>
+
+    Response:
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": {
+            "uid": "14",
+            "username": "newuser",
+            "email": "newaddress@example.com",
+            "user_type": "regular"
+        }
+    }
+    ```
