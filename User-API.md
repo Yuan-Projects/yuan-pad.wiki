@@ -65,7 +65,7 @@ The API lets you do the following with the User resource.
 </td>
   </tr>
   <tr>
-    <td>user</td><td><p><code>{ "user": "rainyjune" }</code></p><p>The user name of this account</p></td>
+    <td>username</td><td><p><code>{ "username": "rainyjune" }</code></p><p>The user name of this account</p></td>
   </tr>
   <tr>
     <td>email</td><td><p><code>{ "email": "email@example.com" }</code></p><p>Email address associated with this account</p></td>
@@ -83,14 +83,18 @@ The API lets you do the following with the User resource.
 
     ```
     {
-      "statusCode": 200,
-      "statusText": "OK",
-      "response": [{
-          "uid": "52",
-          "username": "test",
-          "password": "test",
-          "email": "test@ss.com",
-          "reg_time": "4444"
-      }]
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": [{
+            "uid": 11,
+            "username": "jobs",
+            "email": "jobs@example.com",
+            "user_type": "regular"
+        }, {
+            "uid": 10,
+            "username": "steve",
+            "email": "steve@example.com",
+            "user_type": "regular"
+        }]
     }
     ```
