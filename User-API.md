@@ -49,6 +49,10 @@ The API lets you do the following with the User resource.
 </thead>
 <tbody>
   <tr>
+    <td>uid</td>
+    <td>The account id</td>
+  </tr>
+  <tr>
     <td>user_type</td>
     <td>The type of the account is:  
 <ul>
