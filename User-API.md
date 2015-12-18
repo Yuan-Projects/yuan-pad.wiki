@@ -114,3 +114,28 @@ The API lets you do the following with the User resource.
         }]
     }
     ```
+
+* GET `index.php?controller=user&action=show`
+
+    Get a user by a specified user id. (Root user only or by the user himself)
+
+    Request:
+
+    <table>
+    <thead>
+    <tr>
+      <th>Query String Parameter</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>uid</td>
+      <td>Required. <p>Request without this parameter will get an error something likes:</p> <p><code>{"statusCode":400,"statusText":"Bad Request","response":[]}</code><p>
+<p>If you are an anonymous user and visit this API:</p>
+<p><code>{"statusCode":401,"statusText":"Not Authorized","response":"Login required"}</code></p> 
+<p>If you don't have permission to access this API, the following response returned:<p>
+<p><code>{"statusCode":403,"statusText":"Forbidden","response":[]}</code></p>
+      </td>
+    </tr>
+    </tbody>
+    </table>
