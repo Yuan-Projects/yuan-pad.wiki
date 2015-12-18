@@ -139,3 +139,17 @@ The API lets you do the following with the User resource.
     </tr>
     </tbody>
     </table>
+
+    Response:
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": {
+            "uid": "11",
+            "username": "jobs",
+            "email": "jobs@example.com"
+        }
+    }
+    ```
