@@ -90,7 +90,7 @@ The API lets you do the following with the User resource.
     <tbody>
     <tr>
       <td>RequestVerificationToken</td>
-      <td>Required. </td>
+      <td>Required. Request without this request header will get an error something likes <p><code>{"statusCode":400,"statusText":"Bad Request","response":[]}</code><p></td>
     </tr>
     </tbody>
     </table>
