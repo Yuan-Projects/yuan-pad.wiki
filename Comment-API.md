@@ -12,6 +12,12 @@ A comment is a visitor's response to you site, it will be listed on the index pa
 
     Receive a list of comments by a specified page id. 
 
+3. POST `index.php?controller=post&action=create`
+
+    Create a new comment.
+
+4. 
+
 ## Endpoints
 
 1. GET `index.php?controller=post&action=all`
@@ -136,3 +142,29 @@ A comment is a visitor's response to you site, it will be listed on the index pa
         }
     }
     ```
+
+3. POST `index.php?controller=post&action=create`
+
+    Create a new comment.
+
+    Request:
+
+    <table>
+    <thead>
+    <tr>
+      <th>Query String Parameter</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>user</td>
+      <td>string</td>
+      <td>Required. <p>The user name</p></td>
+    </tr>
+    <tr>
+      <td>content</td>
+      <td>string</td>
+      <td>Required. <p>The comment body</p></td>
+    </tr>
+    </tbody>
+    </table>
