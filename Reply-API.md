@@ -76,3 +76,54 @@ A reply is a statement issued by the root user in response to a comment. Only th
         "response": []
     }
     ```
+
+
+2. POST `index.php?controller=reply&action=update`
+
+    Update an existing Reply.
+
+    Request:
+
+    <table>
+    <thead>
+    <tr>
+      <th>Request Header</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>RequestVerificationToken</td>
+      <td>string</td>
+      <td>Required</td>
+    </tr>
+    </tbody>
+    </table>
+
+    <table>
+    <thead>
+    <tr>
+      <th>Query String Parameter</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>mid</td>
+      <td>integer</td>
+      <td>Required. <p>The Comment ID of the reply</p></td>
+    </tr>
+    <tr>
+      <td>content</td>
+      <td>string</td>
+      <td>Required. <p>The reply body</p></td>
+    </tr>
+    </tbody>
+    </table>
+
+    Response: (TODO)
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": []
+    }
+    ```
