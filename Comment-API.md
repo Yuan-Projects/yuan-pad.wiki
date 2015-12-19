@@ -246,3 +246,20 @@ A comment is a visitor's response to you site, it will be listed on the index pa
     </tr>
     </tbody>
     </table>
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": {
+            "response": {
+                "pid": "9",
+                "uid": null,
+                "uname": "anonymous",
+                "content": "hello, world!",
+                "post_time": "1450492722",
+                "ip": "::1"
+            }
+        }
+    }
+    ```
