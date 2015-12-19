@@ -1,5 +1,4 @@
 ## Comments 
-    ```
 
 * **Create a comment.**
 
