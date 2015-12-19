@@ -1,46 +1,4 @@
 ## Comments 
-
-* **Get comments by page id.**
-
-    This API returns all comments if the pagination is turned off, the page number specified in the GET parameter will be ignored.
-
-    URL: `index.php?controller=post&action=list`
-
-    Method: GET
-
-    Params: page Number Optional
-
-    ```
-{
-  "statusCode": 200,
-  "statusText": "OK",
-  "response": {
-    "comments": [{
-      "id": "54",
-      "ip": "127.0.0.1",
-      "uid": null,
-      "uname": "anonymous",
-      "post_content": "hhhhhhhh",
-      "time": "566666",
-      "reply_content": null,
-      "reply_time": null,
-      "b_username": null
-    }],
-    "total": 1
-  }
-}
-    ```
-or
-
-    ```
-{
-  "statusCode": 404,
-  "statusText": "Not Found",
-  "response": {
-    "comments": [],
-    "total": 0
-  }
-}
     ```
 
 * **Create a comment.**
