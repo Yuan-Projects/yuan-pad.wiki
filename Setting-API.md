@@ -103,8 +103,8 @@ All application level settings are accessible via the Settings API.
     </tr>
     <tr>
       <td>timezone</td>
-      <td></td>
-      <td>Required.<p></p></td>
+      <td>number</td>
+      <td>Required.<p>The desired local time and time zone, dates and time throughout the site will be displayed using this time zone.</p><p>Available values are in the arrary: </p><p><code>[0, 1, 2, 3, 3.5, 4, 4.5, 5, 5.5, 5.75, 6, 6.5, 7, 8, 8.75, 9, 9.5, 10, 10.5, 11, 11.5, 12, 12.75, 13, 14, -1, -2, -3, -3.5, -4, -4.5, -5, -6, -7, -8, -9, -9.5, -10, -11, -12]</code> </p></td>
     </tr>
     <tr>
       <td>lang</td>
