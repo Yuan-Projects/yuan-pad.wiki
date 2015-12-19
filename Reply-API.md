@@ -137,21 +137,6 @@ A reply is a statement issued by the root user in response to a comment. Only th
     <table>
     <thead>
     <tr>
-      <th>Request Header</th><th>Type</th><th>Description</th>
-    </tr>
-    </thead>
-    <tbody>
-    <tr>
-      <td>RequestVerificationToken</td>
-      <td>string</td>
-      <td>Required</td>
-    </tr>
-    </tbody>
-    </table>
-
-    <table>
-    <thead>
-    <tr>
       <th>Query String Parameter</th><th>Type</th><th>Description</th>
     </tr>
     </thead>
@@ -170,12 +155,10 @@ A reply is a statement issued by the root user in response to a comment. Only th
         "statusCode": 200,
         "statusText": "OK",
         "response": {
-            "response": {
-                "rid": "1",
-                "pid": "11",
-                "content": "reply 2.~~~~~~",
-                "r_time": "1450496033"
-            }
+            "rid": "1",
+            "pid": "11",
+            "content": "reply 2.~~~~~~",
+            "r_time": "1450496033"
         }
     }
     ```
