@@ -1,0 +1,40 @@
+## IP Filter
+
+YuanPad uses IP Filter to block IPs which were abused to send junk comments, IP filter is an important part of the anti-spam system.
+
+## What can you do with IP Filter?
+
+1. GET `index.php?controller=badip&action=list`
+
+    Receive a list of all IPs in the black list.
+
+2. POST `index.php?controller=badip&action=create`
+
+    Add an IP address to the black list.
+
+3. POST `index.php?controller=badip&action=update`
+
+    Remove one or more IPs from the black list.
+
+## Endpoints
+ 
+1. GET `index.php?controller=badip&action=list`
+
+    Receive a list of all IPs in the black list.
+
+    Request:
+    
+    <table>
+    <thead>
+    <tr>
+      <th>Request Header</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>RequestVerificationToken</td>
+      <td>string</td>
+      <td>Required</td>
+    </tr>
+    </tbody>
+    </table>
