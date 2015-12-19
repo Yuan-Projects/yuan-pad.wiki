@@ -1,14 +1,5 @@
 ## Comments 
 
-
-* **Delete a comment. Root user only.**
-
-    URL: `index.php?controller=post&action=delete`
-
-    Method: POST
-
-    Parameters: mid
-
 * **Delete multiple comments. Root user only.**
 
     URL: `index.php?controller=post&action=delete_multi_messages`
