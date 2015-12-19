@@ -51,3 +51,52 @@ YuanPad uses IP Filter to block IPs which were abused to send junk comments, IP 
         }]
     }
     ```
+
+2. POST `index.php?controller=badip&action=create`
+
+    Add an IP address to the black list, and receive the list of all blocked IPs.
+
+    Request:
+    
+    <table>
+    <thead>
+    <tr>
+      <th>Request Header</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>RequestVerificationToken</td>
+      <td>string</td>
+      <td>Required</td>
+    </tr>
+    </tbody>
+    </table>
+
+    <table>
+    <thead>
+    <tr>
+      <th>Query String Parameter</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>ip</td>
+      <td>string</td>
+      <td>Required.<p>The IP address to be added into the black list</p></td>
+    </tr>
+    </tbody>
+    </table>
+
+    Response: 
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": [{
+            "ip": "192.168.1.251"
+        }, {
+            "ip": "192.168.1.15"
+        }]
+    }
+    ```
