@@ -35,6 +35,52 @@ A comment is a visitor's response to you site, it will be listed on the index pa
     </tbody>
     </table>
 
+    Response:
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": {
+            "total": 3,
+            "comments": [{
+                "id": 8,
+                "ip": "::1",
+                "uid": null,
+                "uname": "test1",
+                "post_content": "test 1 comments.",
+                "time": "12-19 10:22",
+                "reply_id": null,
+                "reply_content": "",
+                "reply_time": "01-01 08:00",
+                "b_username": null
+            }, {
+                "id": 7,
+                "ip": "::1",
+                "uid": null,
+                "uname": "anonymous",
+                "post_content": "hello, world!",
+                "time": "12-19 10:22",
+                "reply_id": null,
+                "reply_content": "",
+                "reply_time": "01-01 08:00",
+                "b_username": null
+            }, {
+                "id": 6,
+                "ip": "::1",
+                "uid": "0",
+                "uname": "root",
+                "post_content": "vvvvvv",
+                "time": "12-17 16:21",
+                "reply_id": null,
+                "reply_content": "",
+                "reply_time": "01-01 08:00",
+                "b_username": null
+            }]
+        }
+    }
+    ```
+
 2. GET `index.php?controller=post&action=list`
 
     Receive a list of comments by a specified page id. 
@@ -55,3 +101,38 @@ A comment is a visitor's response to you site, it will be listed on the index pa
     </tr>
     </tbody>
     </table>
+
+    Response:
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": {
+            "total": 3,
+            "comments": [{
+                "id": 8,
+                "ip": "::1",
+                "uid": null,
+                "uname": "test1",
+                "post_content": "test 1 comments.",
+                "time": "12-19 10:22",
+                "reply_id": null,
+                "reply_content": "",
+                "reply_time": "01-01 08:00",
+                "b_username": null
+            }, {
+                "id": 7,
+                "ip": "::1",
+                "uid": null,
+                "uname": "anonymous",
+                "post_content": "hello, world!",
+                "time": "12-19 10:22",
+                "reply_id": null,
+                "reply_content": "",
+                "reply_time": "01-01 08:00",
+                "b_username": null
+            }]
+        }
+    }
+    ```
