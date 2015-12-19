@@ -1,14 +1,6 @@
 ## Comments 
 
 
-* **Show detailed information of a comment.**
-
-    URL: `index.php?controller=post&acton=show`
-    
-    Method: GET
-
-    Parameters: mid
-
 * **Delete a comment. Root user only.**
 
     URL: `index.php?controller=post&action=delete`
