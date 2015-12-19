@@ -229,7 +229,7 @@ A reply is a statement issued by the root user in response to a comment. Only th
     </tbody>
     </table>
 
-    Response: (TODO)
+    Response: 
     ```
     {
         "statusCode": 200,
