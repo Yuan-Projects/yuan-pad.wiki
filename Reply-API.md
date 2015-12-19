@@ -207,3 +207,33 @@ A reply is a statement issued by the root user in response to a comment. Only th
         "response": []
     }
     ```
+
+5. POST `index.php?controller=reply&action=deleteAll`
+
+    Remove all Replies.
+
+    Request:
+
+    <table>
+    <thead>
+    <tr>
+      <th>Request Header</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>RequestVerificationToken</td>
+      <td>string</td>
+      <td>Required</td>
+    </tr>
+    </tbody>
+    </table>
+
+    Response: (TODO)
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": []
+    }
+    ```
