@@ -1,12 +1,5 @@
 ## Comments 
 
-* **Update a comment.**
-
-    Update a comment, the root user only.
-
-    URL: `index.php?controller=post&action=update`
-
-    Parameters: mid, update_content
 
 * **Show detailed information of a comment.**
 
