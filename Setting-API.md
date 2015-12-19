@@ -108,17 +108,17 @@ All application level settings are accessible via the Settings API.
     </tr>
     <tr>
       <td>lang</td>
-      <td></td>
-      <td>Required.<p></p></td>
+      <td>string</td>
+      <td>Required.<p>The site's default language</p></td>
     </tr>
     <tr>
       <td>password</td>
-      <td></td>
-      <td>Required.<p></p></td>
+      <td>string</td>
+      <td>optional.<p>The new root user password.</p></td>
     </tr>
     <tr>
       <td>filter_type</td>
-      <td></td>
+      <td>integer</td>
       <td>Required.<p>Text formats define the HTML tags, code, and other formatting that can be used when entering text. Available values:</p> <ul><li><code>1</code>: HTML tags in comments and replies are striped, except the tags you allowed.</li><li><code>2</code>: Special characters in comments and replies will be converted to HTML entities.</li></ul></td>
     </tr>
     <tr>
