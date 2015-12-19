@@ -1,11 +1,4 @@
 ## Comments 
-* **Get all comments from server** Root user only.
-
-    URL: `index.php?controller=post&action=all`
-
-    Method: POST
-
-    Parameters: N/A
 
 * **Get comments by page id.**
 
