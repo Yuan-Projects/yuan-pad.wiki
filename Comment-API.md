@@ -28,6 +28,10 @@ A comment is a visitor's response to you site, it will be listed on the index pa
 
     Remove a Comment.
 
+7. POST `index.php?controller=post&action=delete_multi_messages`
+
+    Remove multiple Comments.
+
 ## Endpoints
 
 1. GET `index.php?controller=post&action=all`
@@ -310,6 +314,52 @@ A comment is a visitor's response to you site, it will be listed on the index pa
       <td>mid</td>
       <td>integer</td>
       <td>Required. <p>The Comment ID</p></td>
+    </tr>
+    </tbody>
+    </table>
+
+    Response:
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": []
+    }
+    ```
+
+7. POST `index.php?controller=post&action=delete_multi_messages`
+
+    Remove multiple Comments. (Root user only)
+
+    Request:
+
+    <table>
+    <thead>
+    <tr>
+      <th>Request Header</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>RequestVerificationToken</td>
+      <td>string</td>
+      <td>Required</td>
+    </tr>
+    </tbody>
+    </table>
+
+    <table>
+    <thead>
+    <tr>
+      <th>Query String Parameter</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>select_mid</td>
+      <td>array</td>
+      <td>Required. <p>The Comment IDs</p></td>
     </tr>
     </tbody>
     </table>
