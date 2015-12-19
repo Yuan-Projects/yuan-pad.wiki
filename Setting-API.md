@@ -59,37 +59,37 @@ All application level settings are accessible via the Settings API.
     <tr>
       <td>site_close</td>
       <td>integer</td>
-      <td>Optional.<p>Available values are:</p><ul> <li><code>0</code> - No</li><li><code>1</code> - Yes</li></ul></td>
+      <td>Optional.<p>Put site into maintenance mode. Available values are:</p><ul> <li><code>0</code> - No</li><li><code>1</code> - Yes</li></ul></td>
     </tr>
     <tr>
       <td>close_reason</td>
       <td>string</td>
-      <td>Optional.<p>The text </p></td>
+      <td>Optional.<p>Message to show visitors when the site is in maintenance mode.</p></td>
     </tr>
     <tr>
       <td>admin_email</td>
-      <td></td>
+      <td>string</td>
       <td>Optional.<p>Email address</p></td>
     </tr>
     <tr>
       <td>copyright_info</td>
-      <td></td>
-      <td>Required.<p></p></td>
+      <td>string</td>
+      <td>Optional.<p>Copyright message will be displayed in the bottom of front page.</p></td>
     </tr>
     <tr>
       <td>filter_words</td>
-      <td></td>
-      <td>Required.<p></p></td>
+      <td>string</td>
+      <td>Optional.<p>The bad words list, should be a comma separated string.</p></td>
     </tr>
     <tr>
       <td>valid_code_open</td>
-      <td></td>
-      <td>Required.<p></p></td>
+      <td>number</td>
+      <td>Required.<p>Enable the Captcha feature. Defaults to <code>0</code>. Available values are:</p><ul> <li><code>0</code> - No</li><li><code>1</code> - Yes</li></ul></td>
     </tr>
     <tr>
       <td>page_on</td>
-      <td></td>
-      <td>Required.<p></p></td>
+      <td>number</td>
+      <td>Required.<p>Enable the pagination feature on the front page. Available values are:</p><ul> <li><code>0</code> - No</li><li><code>1</code> - Yes</li></ul></td>
     </tr>
     <tr>
       <td>num_perpage</td>
