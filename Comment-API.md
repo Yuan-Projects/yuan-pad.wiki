@@ -20,6 +20,10 @@ A comment is a visitor's response to you site, it will be listed on the index pa
 
     Modify an existing Comment.
 
+5. GET `index.php?controller=post&acton=show&mid={commentId}`
+
+    Receive a single Comment.
+
 ## Endpoints
 
 1. GET `index.php?controller=post&action=all`
@@ -220,6 +224,25 @@ A comment is a visitor's response to you site, it will be listed on the index pa
       <td>update_content</td>
       <td>string</td>
       <td>Required.<p>The Comment body</p></td>
+    </tr>
+    </tbody>
+    </table>
+
+5. GET `index.php?controller=post&acton=show`
+
+    Receive a single Comment by its ID.
+
+    <table>
+    <thead>
+    <tr>
+      <th>Query String Parameter</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>mid</td>
+      <td>integer</td>
+      <td>Required. <p>The Comment ID</p></td>
     </tr>
     </tbody>
     </table>
