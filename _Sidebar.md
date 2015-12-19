@@ -2,5 +2,5 @@
 * [Comment](Comment-API)
 * [IP Filter](IP-Filter-API)
 * [Reply](Reply-API)
-* [Settings](Settings-API)
+* [Setting](Setting-API)
 * [User](User-API)
