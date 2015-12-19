@@ -168,3 +168,15 @@ A comment is a visitor's response to you site, it will be listed on the index pa
     </tr>
     </tbody>
     </table>
+
+    Response:
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": {
+            "insert_id": 9
+        }
+    }
+    ```
