@@ -6,17 +6,19 @@ A comment is a visitor's response to you site, it will be listed on the index pa
 
 1. GET `index.php?controller=post&action=all`
 
-    Receive a list of all comments
+    Receive a list of all Comments
 
 2. GET `index.php?controller=post&action=list&page={pageId}`
 
-    Receive a list of comments by a specified page id. 
+    Receive a list of Comments by a specified page id. 
 
 3. POST `index.php?controller=post&action=create`
 
-    Create a new comment.
+    Create a new Comment.
 
-4. 
+4. POST `index.php?controller=post&action=update`
+
+    Modify an existing Comment.
 
 ## Endpoints
 
@@ -180,3 +182,24 @@ A comment is a visitor's response to you site, it will be listed on the index pa
         }
     }
     ```
+
+4. POST `index.php?controller=post&action=update`
+
+    Update an existing Comment. (Root user only)
+
+    Request:
+
+    <table>
+    <thead>
+    <tr>
+      <th>Request Header</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>RequestVerificationToken</td>
+      <td>string</td>
+      <td>Required</td>
+    </tr>
+    </tbody>
+    </table>
