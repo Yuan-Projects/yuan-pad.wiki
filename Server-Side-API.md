@@ -1,25 +1,5 @@
 ## Comments 
 
-* **Create a comment.**
-
-    URL: `index.php?controller=post&action=create`
-
-    Method: POST
-
-    Parameters: user, content
-
-    Response:
-
-    ```
-{
-    "statusCode": 200,
-    "statusText": "OK",
-    "response": {
-        "insert_id": 5
-    }
-}
-    ```
-
 * **Update a comment.**
 
     Update a comment, the root user only.
