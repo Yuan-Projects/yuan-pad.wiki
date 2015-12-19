@@ -228,6 +228,16 @@ A comment is a visitor's response to you site, it will be listed on the index pa
     </tbody>
     </table>
 
+    Response:(TODO)
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": []
+    }
+    ```
+
 5. GET `index.php?controller=post&acton=show`
 
     Receive a single Comment by its ID.
