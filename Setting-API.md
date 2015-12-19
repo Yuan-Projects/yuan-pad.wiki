@@ -167,3 +167,49 @@ All application level settings are accessible via the Settings API.
         }
     }
     ```
+
+3. GET `index.php?controller=config&action=showAll`
+
+    Returns all site configuration except admin password.
+
+    <table>
+    <thead>
+    <tr>
+      <th>Request Header</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>RequestVerificationToken</td>
+      <td>string</td>
+      <td>Required</td>
+    </tr>
+    </tbody>
+    </table>
+
+    Response:
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": {
+            "board_name": "test",
+            "site_close": "0",
+            "close_reason": "Off line now.",
+            "admin_email": "rainyjune@live.cn",
+            "copyright_info": "Copyright \u00a9 MySite",
+            "filter_words": "fuck",
+            "valid_code_open": "0",
+            "page_on": "0",
+            "num_perpage": "10",
+            "theme": "spa",
+            "admin": "root",
+            "lang": "en",
+            "timezone": "8",
+            "filter_type": "1",
+            "allowed_tags": "<a><em><strong><cite><code><ul><ol><li><dl><dt><dd>"
+        }
+    }
+
+    ```
