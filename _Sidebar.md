@@ -1,4 +1,4 @@
   API Reference
 * [Comment](Comment-API)
-* Reply
+* [Reply](Reply-API)
 * [User](User-API)
