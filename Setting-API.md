@@ -20,3 +20,36 @@ All application level settings are accessible via the Settings API.
 
     Returns translations according to the site language set.
 
+
+## Endpoints
+
+1. POST `index.php?controller=config&action=update`
+
+    Update application Settings.(Root user only)
+
+    Request:
+
+    <table>
+    <thead>
+    <tr>
+      <th>Request Header</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>RequestVerificationToken</td>
+      <td>string</td>
+      <td>Required</td>
+    </tr>
+    </tbody>
+    </table>
+
+    Response:
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": []
+    }
+    ```
