@@ -44,6 +44,91 @@ All application level settings are accessible via the Settings API.
     </tbody>
     </table>
 
+    <table>
+    <thead>
+    <tr>
+      <th>Query String Parameter</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>board_name</td>
+      <td>string</td>
+      <td>Optional. <p>Site name.</p></td>
+    </tr>
+    <tr>
+      <td>site_close</td>
+      <td>integer</td>
+      <td>Optional.<p>Available values are:</p><ul> <li><code>0</code> - No</li><li><code>1</code> - Yes</li></ul></td>
+    </tr>
+    <tr>
+      <td>close_reason</td>
+      <td>string</td>
+      <td>Optional.<p>The text </p></td>
+    </tr>
+    <tr>
+      <td>admin_email</td>
+      <td></td>
+      <td>Optional.<p>Email address</p></td>
+    </tr>
+    <tr>
+      <td>copyright_info</td>
+      <td></td>
+      <td>Required.<p></p></td>
+    </tr>
+    <tr>
+      <td>filter_words</td>
+      <td></td>
+      <td>Required.<p></p></td>
+    </tr>
+    <tr>
+      <td>valid_code_open</td>
+      <td></td>
+      <td>Required.<p></p></td>
+    </tr>
+    <tr>
+      <td>page_on</td>
+      <td></td>
+      <td>Required.<p></p></td>
+    </tr>
+    <tr>
+      <td>num_perpage</td>
+      <td>integer</td>
+      <td>Required.<p>Number of comments on the front page</p></td>
+    </tr>
+    <tr>
+      <td>theme</td>
+      <td></td>
+      <td>Required.<p></p></td>
+    </tr>
+    <tr>
+      <td>timezone</td>
+      <td></td>
+      <td>Required.<p></p></td>
+    </tr>
+    <tr>
+      <td>lang</td>
+      <td></td>
+      <td>Required.<p></p></td>
+    </tr>
+    <tr>
+      <td>password</td>
+      <td></td>
+      <td>Required.<p></p></td>
+    </tr>
+    <tr>
+      <td>filter_type</td>
+      <td></td>
+      <td>Required.<p></p></td>
+    </tr>
+    <tr>
+      <td>allowed_tags</td>
+      <td></td>
+      <td>Required.<p></p></td>
+    </tr>
+    </tbody>
+    </table>
+
     Response:
 
     ```
