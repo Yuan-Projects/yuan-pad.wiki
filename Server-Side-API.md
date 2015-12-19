@@ -1,13 +1,5 @@
 
 
-## RSS output
-
-URL: `index.php?action=rss`
-
-Method: GET
-
-Parameters: N/A
-
 ## Administration Control Panel
 
 * **Site System Information** Root user only.
