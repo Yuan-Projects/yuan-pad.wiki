@@ -94,9 +94,7 @@ YuanPad uses IP Filter to block IPs which were abused to send junk comments, IP 
         "statusCode": 200,
         "statusText": "OK",
         "response": [{
-            "ip": "192.168.1.251"
-        }, {
-            "ip": "192.168.1.15"
+            "ip": "210.78.137.46"
         }]
     }
     ```
