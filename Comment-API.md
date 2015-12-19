@@ -32,6 +32,10 @@ A comment is a visitor's response to you site, it will be listed on the index pa
 
     Remove multiple Comments.
 
+8. POST `index.php?controller=post&action=deleteAll`
+
+    Remove all Comments.
+
 ## Endpoints
 
 1. GET `index.php?controller=post&action=all`
@@ -360,6 +364,37 @@ A comment is a visitor's response to you site, it will be listed on the index pa
       <td>select_mid</td>
       <td>array</td>
       <td>Required. <p>The Comment IDs</p></td>
+    </tr>
+    </tbody>
+    </table>
+
+    Response:
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": []
+    }
+    ```
+
+8. POST `index.php?controller=post&action=deleteAll`
+
+    Remove all Comments. (Root user only)
+
+    Request:
+
+    <table>
+    <thead>
+    <tr>
+      <th>Request Header</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>RequestVerificationToken</td>
+      <td>string</td>
+      <td>Required</td>
     </tr>
     </tbody>
     </table>
