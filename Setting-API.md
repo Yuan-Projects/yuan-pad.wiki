@@ -98,8 +98,8 @@ All application level settings are accessible via the Settings API.
     </tr>
     <tr>
       <td>theme</td>
-      <td></td>
-      <td>Required.<p></p></td>
+      <td>string</td>
+      <td>Required.<p>The default theme, defaults to <code>spa</code>. You can develop your own custom theme.</p></td>
     </tr>
     <tr>
       <td>timezone</td>
