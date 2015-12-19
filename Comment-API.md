@@ -24,6 +24,10 @@ A comment is a visitor's response to you site, it will be listed on the index pa
 
     Receive a single Comment.
 
+6. POST `index.php?controller=post&action=delete`
+
+    Remove a Comment.
+
 ## Endpoints
 
 1. GET `index.php?controller=post&action=all`
@@ -271,5 +275,51 @@ A comment is a visitor's response to you site, it will be listed on the index pa
                 "ip": "::1"
             }
         }
+    }
+    ```
+
+6. POST `index.php?controller=post&action=delete`
+
+    Remove a Comment. (Root user only)
+
+    Request:
+
+    <table>
+    <thead>
+    <tr>
+      <th>Request Header</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>RequestVerificationToken</td>
+      <td>string</td>
+      <td>Required</td>
+    </tr>
+    </tbody>
+    </table>
+
+    <table>
+    <thead>
+    <tr>
+      <th>Query String Parameter</th><th>Type</th><th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>mid</td>
+      <td>integer</td>
+      <td>Required. <p>The Comment ID</p></td>
+    </tr>
+    </tbody>
+    </table>
+
+    Response:
+
+    ```
+    {
+        "statusCode": 200,
+        "statusText": "OK",
+        "response": []
     }
     ```
