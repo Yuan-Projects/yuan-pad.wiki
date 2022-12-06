@@ -1,4 +1,6 @@
 TODO list
 
-* Upgrade to latest React
-* 
+* Upgrade to the latest React
+* Upgrade build tools
+* Write test cases
+* Rewrite to ES modules
