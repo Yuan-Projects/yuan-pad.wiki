@@ -4,3 +4,7 @@ TODO list
 * Upgrade build tools
 * Write test cases
 * Rewrite to ES modules
+
+Antipatterns
+
+* isMounted
