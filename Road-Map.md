@@ -8,3 +8,4 @@ TODO list
 Antipatterns
 
 * isMounted
+* Mixin
