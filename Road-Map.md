@@ -9,3 +9,4 @@ Antipatterns
 
 * isMounted
 * Mixin
+* react-addons-linked-state-mixin
